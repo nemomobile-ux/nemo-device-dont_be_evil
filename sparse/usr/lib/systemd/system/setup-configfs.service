@@ -1,10 +1,10 @@
 [Unit]
 Description=Setup configfs
-After=lecal-fs.target
+After=local-fs.target
 Before=usb-moded.service
 
 [Service]
-Type=simple
+Type=oneshot
 ExecStart=/usr/bin/setup-configfs.sh
 RemainAfterExit=yes
 
